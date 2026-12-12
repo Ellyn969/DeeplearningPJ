@@ -1,0 +1,92 @@
+{
+  "status": "completed",
+  "source_sha256": "1a73a2ea48ba9e74a73f18623f4093e49db0cb22898379df96d1ee9228cb1137",
+  "code_sha256": "72f20ed872f745b2f7c56de9eac47c130d98c3212fc4ae8f079826074080d8e2",
+  "independent_videos": 3,
+  "independent_action_blocks": 3,
+  "seeds": 2,
+  "conditions_per_case_seed": 11,
+  "case_forwards": 66,
+  "batch_forwards": 22,
+  "groups": {
+    "mask": {
+      "comparisons": 48,
+      "argmax_changes": 0,
+      "max_probability_abs_delta": 0.19499284029006958
+    },
+    "coverage_only_attention": {
+      "comparisons": 6,
+      "argmax_changes": 0,
+      "max_probability_abs_delta": 0.04662221670150757
+    },
+    "spatial_permutation": {
+      "comparisons": 6,
+      "argmax_changes": 0,
+      "max_probability_abs_delta": 5.960464477539063e-08
+    }
+  },
+  "replay_max_abs_probability_difference": 1.1920928955078125e-07,
+  "original_labels": [
+    1,
+    0,
+    1
+  ],
+  "original_predictions_by_seed": {
+    "20261130": [
+      1,
+      0,
+      1
+    ],
+    "20261131": [
+      1,
+      1,
+      2
+    ]
+  },
+  "label_map": {
+    "0": "violated",
+    "1": "followed",
+    "2": "CBD"
+  },
+  "case_1_fixed_window_comparison": [
+    {
+      "seed": 20261130,
+      "leave_w1_out": {
+        "p_followed": 0.8835623264312744,
+        "delta_p_followed": 0.05527764558792114
+      },
+      "leave_w3_out": {
+        "p_followed": 0.7487589120864868,
+        "delta_p_followed": -0.07952576875686646
+      },
+      "only_w1": {
+        "p_followed": 0.8242161273956299,
+        "delta_p_followed": -0.004068553447723389
+      },
+      "only_w3": {
+        "p_followed": 0.9583653211593628,
+        "delta_p_followed": 0.13008064031600952
+      }
+    },
+    {
+      "seed": 20261131,
+      "leave_w1_out": {
+        "p_followed": 0.563624918460846,
+        "delta_p_followed": 0.026357412338256836
+      },
+      "leave_w3_out": {
+        "p_followed": 0.5164926052093506,
+        "delta_p_followed": -0.020774900913238525
+      },
+      "only_w1": {
+        "p_followed": 0.5086179375648499,
+        "delta_p_followed": -0.028649568557739258
+      },
+      "only_w3": {
+        "p_followed": 0.6055186986923218,
+        "delta_p_followed": 0.06825119256973267
+      }
+    }
+  ],
+  "scope": "Fixed TRAIN examples. Masked or attention intervention conditions have no classification gold."
+}

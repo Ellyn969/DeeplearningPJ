@@ -1,0 +1,30 @@
+{
+  "version": "vm_joint_v1_20261123",
+  "variants": [
+    "full",
+    "null",
+    "queryoff"
+  ],
+  "seeds": [
+    20261130,
+    20261131
+  ],
+  "text_model": "models/all-MiniLM-L6-v2",
+  "text_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "text_max_tokens": 256,
+  "width": 64,
+  "rank": 4,
+  "alpha": 8,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 5,
+  "head_lr": 0.001,
+  "lora_lr": 0.0001,
+  "weight_decay": 0.01,
+  "gradient_clip": 5.0,
+  "class_weight_mode": "inverse_frequency",
+  "precision": "float32",
+  "threads": 4,
+  "distillation": false,
+  "extra_pair_loss": false
+}

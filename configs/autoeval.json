@@ -1,0 +1,17 @@
+{
+  "max_epochs": 3,
+  "accumulation": 8,
+  "class_weight_cap": 3.0,
+  "weight_decay": 0.0,
+  "warmup_fraction": 0.03,
+  "lr_floor_fraction": 0.1,
+  "clip_grad_norm": 1.0,
+  "decoded_video_lru_entries": 16,
+  "learning_rates": [
+    0.0001
+  ],
+  "seeds": [
+    20261130,
+    20261131
+  ]
+}

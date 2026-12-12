@@ -1,0 +1,1641 @@
+{
+  "test": {
+    "Q-Frozen": {
+      "path": "test/predictions/Q-Frozen.jsonl",
+      "source_sha256": "68d0b60e9892393553e25993e79bf013574e2cce4cd81f42a109e91b4f9a906c",
+      "seed": 20261130,
+      "selection": "validation-selected epoch 5",
+      "family": "Qwen"
+    },
+    "QP1-Joint_s20261140": {
+      "path": "test/predictions/QP1-Joint_s20261140.jsonl",
+      "source_sha256": "68d0b60e9892393553e25993e79bf013574e2cce4cd81f42a109e91b4f9a906c",
+      "seed": 20261140,
+      "selection": "fixed epoch 10",
+      "family": "Qwen"
+    },
+    "QP1-Joint_s20261141": {
+      "path": "test/predictions/QP1-Joint_s20261141.jsonl",
+      "source_sha256": "68d0b60e9892393553e25993e79bf013574e2cce4cd81f42a109e91b4f9a906c",
+      "seed": 20261141,
+      "selection": "fixed epoch 10",
+      "family": "Qwen"
+    },
+    "QP1-Joint_s20261142": {
+      "path": "test/predictions/QP1-Joint_s20261142.jsonl",
+      "source_sha256": "68d0b60e9892393553e25993e79bf013574e2cce4cd81f42a109e91b4f9a906c",
+      "seed": 20261142,
+      "selection": "fixed epoch 10",
+      "family": "Qwen"
+    },
+    "QP1-Text_s20261140": {
+      "path": "test/predictions/QP1-Text_s20261140.jsonl",
+      "source_sha256": "e042fef77ed535d2cfdd117a074634b84b0b15cd59adbd9a665f3d4cafc0ed16",
+      "seed": 20261140,
+      "selection": "fixed epoch 10",
+      "family": "Qwen"
+    },
+    "QP1-Text_s20261141": {
+      "path": "test/predictions/QP1-Text_s20261141.jsonl",
+      "source_sha256": "e042fef77ed535d2cfdd117a074634b84b0b15cd59adbd9a665f3d4cafc0ed16",
+      "seed": 20261141,
+      "selection": "fixed epoch 10",
+      "family": "Qwen"
+    },
+    "QP1-Text_s20261142": {
+      "path": "test/predictions/QP1-Text_s20261142.jsonl",
+      "source_sha256": "e042fef77ed535d2cfdd117a074634b84b0b15cd59adbd9a665f3d4cafc0ed16",
+      "seed": 20261142,
+      "selection": "fixed epoch 10",
+      "family": "Qwen"
+    },
+    "Q-Lang": {
+      "path": "test/predictions/Q-Lang.jsonl",
+      "source_sha256": "d23cd736435fe7c6f1905378e1a7e83a49006bf1bf1b5631587091b5db10532d",
+      "seed": 20261130,
+      "selection": "validation-selected epoch 5",
+      "family": "Qwen"
+    },
+    "Q-LangVision": {
+      "path": "test/predictions/Q-LangVision.jsonl",
+      "source_sha256": "bd2cb4c313efd1dcacda27febadf493a1e7f690dd5fed486aa7a870e7a327590",
+      "seed": 20261130,
+      "selection": "validation-selected epoch 5",
+      "family": "Qwen"
+    },
+    "N3_full_20261230": {
+      "path": "test/predictions/N3_full_20261230.jsonl",
+      "source_sha256": "7a47edf4cd85bb6a7d9106fc3451d7fae8a42cc08cf05760d62fd5b01a57e768",
+      "family": "N3",
+      "seed": 20261230,
+      "selection": "fixed epoch 30"
+    },
+    "N3_queryoff_20261230": {
+      "path": "test/predictions/N3_queryoff_20261230.jsonl",
+      "source_sha256": "13930c989f35065508568b75a895e250a9aebdab1f9befa45fbde0bc7a9343aa",
+      "family": "N3",
+      "seed": 20261230,
+      "selection": "fixed epoch 30"
+    },
+    "N3_mean_20261230": {
+      "path": "test/predictions/N3_mean_20261230.jsonl",
+      "source_sha256": "45bdf7c466c463509ee6b1ee11d3795206ac82cce078d506b38ca3371e186bc0",
+      "family": "N3",
+      "seed": 20261230,
+      "selection": "fixed epoch 30"
+    },
+    "N3_null_20261230": {
+      "path": "test/predictions/N3_null_20261230.jsonl",
+      "source_sha256": "d75c00bc10f149ec506e12c573ad4f73c13f8353a4a15e627a9cb08987a8f1cc",
+      "family": "N3",
+      "seed": 20261230,
+      "selection": "fixed epoch 30"
+    },
+    "N3_full_20261231": {
+      "path": "test/predictions/N3_full_20261231.jsonl",
+      "source_sha256": "32f6d96c40e5a69d91bdba1cd1aee142b0744519a55598ad1c59a5229f9b438b",
+      "family": "N3",
+      "seed": 20261231,
+      "selection": "fixed epoch 30"
+    },
+    "N3_queryoff_20261231": {
+      "path": "test/predictions/N3_queryoff_20261231.jsonl",
+      "source_sha256": "73e5d626cf7cc373c39e933b6d93c0b9edabfcf22bfec515eb8329cd45d3b541",
+      "family": "N3",
+      "seed": 20261231,
+      "selection": "fixed epoch 30"
+    },
+    "N3_mean_20261231": {
+      "path": "test/predictions/N3_mean_20261231.jsonl",
+      "source_sha256": "9a449101a8a8662e9cd8d07b9e69f2d2b531f79432ff63f0ed353aad0f834e2c",
+      "family": "N3",
+      "seed": 20261231,
+      "selection": "fixed epoch 30"
+    },
+    "N3_null_20261231": {
+      "path": "test/predictions/N3_null_20261231.jsonl",
+      "source_sha256": "0e0ab4e490f284b54ad95885133e182fd6d0b4f2769c963734b1b19f8a8170ba",
+      "family": "N3",
+      "seed": 20261231,
+      "selection": "fixed epoch 30"
+    },
+    "N3_full_20261232": {
+      "path": "test/predictions/N3_full_20261232.jsonl",
+      "source_sha256": "3eb6a8332b84c9f05b2dd7e4f6cd9d4abaa66ae5ba1e2a7e53c9a112ab85b19e",
+      "family": "N3",
+      "seed": 20261232,
+      "selection": "fixed epoch 30"
+    },
+    "N3_queryoff_20261232": {
+      "path": "test/predictions/N3_queryoff_20261232.jsonl",
+      "source_sha256": "e58174683b9bddf6323a84a142210788161725f8860d39427abec97365bf9f65",
+      "family": "N3",
+      "seed": 20261232,
+      "selection": "fixed epoch 30"
+    },
+    "N3_mean_20261232": {
+      "path": "test/predictions/N3_mean_20261232.jsonl",
+      "source_sha256": "fad6f4ae4deb9a09cfe64ecdb3f193e9ed122f8bf2e3b834d703e0195a2c1a5b",
+      "family": "N3",
+      "seed": 20261232,
+      "selection": "fixed epoch 30"
+    },
+    "N3_null_20261232": {
+      "path": "test/predictions/N3_null_20261232.jsonl",
+      "source_sha256": "e1ac1e4986452ed8804acf94c382bd840102684a87d9d365eea9d8fd21f082e3",
+      "family": "N3",
+      "seed": 20261232,
+      "selection": "fixed epoch 30"
+    },
+    "N3_best_20261130": {
+      "path": "test/predictions/N3_best_20261130.jsonl",
+      "source_sha256": "b9f56610e61dc9198c3cbe4a8155112ac6d0e299a3025c6ff0310842ca133886",
+      "family": "N3",
+      "seed": 20261130,
+      "selection": "validation-selected"
+    },
+    "N3_best_20261131": {
+      "path": "test/predictions/N3_best_20261131.jsonl",
+      "source_sha256": "49ac5145910f037a489197447af926eeb1f9da1c6a3a1411eecdcdcca62c8605",
+      "family": "N3",
+      "seed": 20261131,
+      "selection": "validation-selected"
+    },
+    "AutoEval_R1_20261130": {
+      "path": "test/predictions/AutoEval_R1_20261130.jsonl",
+      "source_sha256": "c204545cb8e53a148640f08904d9d7a4c76b7b95689166e08b93edba0c5928d2",
+      "family": "AutoEval",
+      "seed": 20261130,
+      "selection": "validation-selected"
+    },
+    "AutoEval_R2_20261130": {
+      "path": "test/predictions/AutoEval_R2_20261130.jsonl",
+      "source_sha256": "108988418ab66ad01146757b83358c053b59b9e19f766abda8b4655f92106fb9",
+      "family": "AutoEval",
+      "seed": 20261130,
+      "selection": "validation-selected"
+    },
+    "AutoEval_R1_20261131": {
+      "path": "test/predictions/AutoEval_R1_20261131.jsonl",
+      "source_sha256": "9d207c85a9f0cafc2c9b9fb979a03950e613f984399499be8af24c540f42532e",
+      "family": "AutoEval",
+      "seed": 20261131,
+      "selection": "validation-selected"
+    },
+    "AutoEval_R2_20261131": {
+      "path": "test/predictions/AutoEval_R2_20261131.jsonl",
+      "source_sha256": "270c24b5594a10c3402fc98e46247a984f57a14935767b7f5b5318c6ac524086",
+      "family": "AutoEval",
+      "seed": 20261131,
+      "selection": "validation-selected"
+    }
+  },
+  "validation": {
+    "AutoEval_R0_s20261130": {
+      "path": "validation/predictions/AutoEval_R0_s20261130.jsonl",
+      "source_sha256": "5c2693e1d578bbb4870f1941202ee9d55a35c5e9f8cca9bfd52c5fe35823c2bc",
+      "family": "AutoEval",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.4371402310171989,
+        "accuracy": 0.6526548672566371,
+        "confusion_matrix": [
+          [
+            36,
+            67,
+            13
+          ],
+          [
+            29,
+            254,
+            0
+          ],
+          [
+            7,
+            41,
+            5
+          ]
+        ],
+        "per_class_f1": [
+          0.3829787234042553,
+          0.7875968992248062,
+          0.14084507042253522
+        ]
+      }
+    },
+    "AutoEval_R0_s20261131": {
+      "path": "validation/predictions/AutoEval_R0_s20261131.jsonl",
+      "source_sha256": "c3e86a5424591c8e3eb4b88fb08cd8d6c2c9071735fcca63973ca109772a67f5",
+      "family": "AutoEval",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.48640970850755216,
+        "accuracy": 0.6814159292035398,
+        "confusion_matrix": [
+          [
+            23,
+            77,
+            16
+          ],
+          [
+            9,
+            270,
+            4
+          ],
+          [
+            1,
+            37,
+            15
+          ]
+        ],
+        "per_class_f1": [
+          0.3087248322147651,
+          0.8095952023988006,
+          0.3409090909090909
+        ]
+      }
+    },
+    "AutoEval_R1_s20261130": {
+      "path": "validation/predictions/AutoEval_R1_s20261130.jsonl",
+      "source_sha256": "0741a0e2070d873dd56740b4df906523ede132648494ba9145f4f0c2a6917a98",
+      "family": "AutoEval",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.4310557971574921,
+        "accuracy": 0.6482300884955752,
+        "confusion_matrix": [
+          [
+            34,
+            71,
+            11
+          ],
+          [
+            28,
+            254,
+            1
+          ],
+          [
+            7,
+            41,
+            5
+          ]
+        ],
+        "per_class_f1": [
+          0.3675675675675676,
+          0.7827426810477658,
+          0.14285714285714285
+        ]
+      }
+    },
+    "AutoEval_R1_s20261131": {
+      "path": "validation/predictions/AutoEval_R1_s20261131.jsonl",
+      "source_sha256": "009c7243a846f57f57bf60cb5bdee5c63ada549dde63e0bc7b48724893448c7c",
+      "family": "AutoEval",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.4995553370979173,
+        "accuracy": 0.6858407079646017,
+        "confusion_matrix": [
+          [
+            26,
+            76,
+            14
+          ],
+          [
+            11,
+            269,
+            3
+          ],
+          [
+            2,
+            36,
+            15
+          ]
+        ],
+        "per_class_f1": [
+          0.33548387096774196,
+          0.8102409638554217,
+          0.35294117647058826
+        ]
+      }
+    },
+    "AutoEval_R2_s20261130": {
+      "path": "validation/predictions/AutoEval_R2_s20261130.jsonl",
+      "source_sha256": "35c70aafb65528a582513b3cb38347dea84add22b6c8c04202f6b4eb1dcb49b2",
+      "family": "AutoEval",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.417320526842016,
+        "accuracy": 0.672566371681416,
+        "confusion_matrix": [
+          [
+            34,
+            76,
+            6
+          ],
+          [
+            14,
+            268,
+            1
+          ],
+          [
+            16,
+            35,
+            2
+          ]
+        ],
+        "per_class_f1": [
+          0.37777777777777777,
+          0.8096676737160121,
+          0.06451612903225806
+        ]
+      }
+    },
+    "AutoEval_R2_s20261131": {
+      "path": "validation/predictions/AutoEval_R2_s20261131.jsonl",
+      "source_sha256": "fb39742cdf593a6439218864e2bf9715ffa14419be7fbf0df1f19ad65333d3de",
+      "family": "AutoEval",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.49210440213437096,
+        "accuracy": 0.6836283185840708,
+        "confusion_matrix": [
+          [
+            24,
+            77,
+            15
+          ],
+          [
+            10,
+            270,
+            3
+          ],
+          [
+            1,
+            37,
+            15
+          ]
+        ],
+        "per_class_f1": [
+          0.31788079470198677,
+          0.8095952023988006,
+          0.3488372093023256
+        ]
+      }
+    },
+    "Joint_full_s20261130": {
+      "path": "validation/predictions/Joint_full_s20261130.jsonl",
+      "source_sha256": "b6f904e29c2c216889ba8fe66782adb71717b581f912a36b673c5d5e721fad58",
+      "family": "VideoMAE joint",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.3613400660858288,
+        "accuracy": 0.48008849557522126,
+        "confusion_matrix": [
+          [
+            43,
+            51,
+            22
+          ],
+          [
+            98,
+            167,
+            18
+          ],
+          [
+            16,
+            30,
+            7
+          ]
+        ],
+        "per_class_f1": [
+          0.315018315018315,
+          0.6290018832391714,
+          0.14
+        ]
+      }
+    },
+    "Joint_full_s20261131": {
+      "path": "validation/predictions/Joint_full_s20261131.jsonl",
+      "source_sha256": "26774bb3e1766e5ef2dc1762e10408a4d1b1982e081c316545dd0d3de6abb363",
+      "family": "VideoMAE joint",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.34515445522471283,
+        "accuracy": 0.5265486725663717,
+        "confusion_matrix": [
+          [
+            22,
+            81,
+            13
+          ],
+          [
+            47,
+            210,
+            26
+          ],
+          [
+            11,
+            36,
+            6
+          ]
+        ],
+        "per_class_f1": [
+          0.22448979591836735,
+          0.6885245901639344,
+          0.12244897959183673
+        ]
+      }
+    },
+    "Joint_null_s20261130": {
+      "path": "validation/predictions/Joint_null_s20261130.jsonl",
+      "source_sha256": "db31dae38d6ecdec41e0d1e9545e77fb9ec3a59aeeb70e9dd21f94782c29b581",
+      "family": "VideoMAE joint",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.3929258682887444,
+        "accuracy": 0.5796460176991151,
+        "confusion_matrix": [
+          [
+            24,
+            70,
+            22
+          ],
+          [
+            37,
+            229,
+            17
+          ],
+          [
+            8,
+            36,
+            9
+          ]
+        ],
+        "per_class_f1": [
+          0.2594594594594595,
+          0.7411003236245954,
+          0.1782178217821782
+        ]
+      }
+    },
+    "Joint_null_s20261131": {
+      "path": "validation/predictions/Joint_null_s20261131.jsonl",
+      "source_sha256": "26edd6b24c2d0581c2da14361b86fb1ec5b314462b21c4ac5e6f9d0aad8dd73d",
+      "family": "VideoMAE joint",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.3747412008281573,
+        "accuracy": 0.581858407079646,
+        "confusion_matrix": [
+          [
+            18,
+            86,
+            12
+          ],
+          [
+            27,
+            237,
+            19
+          ],
+          [
+            7,
+            38,
+            8
+          ]
+        ],
+        "per_class_f1": [
+          0.21428571428571427,
+          0.7360248447204969,
+          0.17391304347826086
+        ]
+      }
+    },
+    "Joint_queryoff_s20261130": {
+      "path": "validation/predictions/Joint_queryoff_s20261130.jsonl",
+      "source_sha256": "662428cd070874f84838df45693098a0072070c3759e920cd111102f989ef255",
+      "family": "VideoMAE joint",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.3306897463923305,
+        "accuracy": 0.46017699115044247,
+        "confusion_matrix": [
+          [
+            24,
+            61,
+            31
+          ],
+          [
+            50,
+            175,
+            58
+          ],
+          [
+            11,
+            33,
+            9
+          ]
+        ],
+        "per_class_f1": [
+          0.23880597014925373,
+          0.6340579710144928,
+          0.11920529801324503
+        ]
+      }
+    },
+    "Joint_queryoff_s20261131": {
+      "path": "validation/predictions/Joint_queryoff_s20261131.jsonl",
+      "source_sha256": "907469f29a53f868c4d6643e5c05aa22bbe8cf03d78a231a7df9843da454f7aa",
+      "family": "VideoMAE joint",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.3595872135539971,
+        "accuracy": 0.4778761061946903,
+        "confusion_matrix": [
+          [
+            36,
+            56,
+            24
+          ],
+          [
+            71,
+            171,
+            41
+          ],
+          [
+            15,
+            29,
+            9
+          ]
+        ],
+        "per_class_f1": [
+          0.3025210084033613,
+          0.634508348794063,
+          0.14173228346456693
+        ]
+      }
+    },
+    "P1-W_s20261130": {
+      "path": "validation/predictions/P1-W_s20261130.jsonl",
+      "source_sha256": "1251b4bb7e422abd1d89ab8f094f4f685b816519674672f9a8ec5c7347cf17ef",
+      "family": "Rule-only",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.4125952715188719,
+        "accuracy": 0.5221238938053098,
+        "confusion_matrix": [
+          [
+            47,
+            43,
+            26
+          ],
+          [
+            67,
+            177,
+            39
+          ],
+          [
+            14,
+            27,
+            12
+          ]
+        ],
+        "per_class_f1": [
+          0.38524590163934425,
+          0.6679245283018868,
+          0.18461538461538463
+        ]
+      }
+    },
+    "P1-W_s20261131": {
+      "path": "validation/predictions/P1-W_s20261131.jsonl",
+      "source_sha256": "4c00107c9807dfe6d3e2b7595db43e5ac745c6a89ec8c89f381598da40bfc143",
+      "family": "Rule-only",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.43515196357780256,
+        "accuracy": 0.581858407079646,
+        "confusion_matrix": [
+          [
+            49,
+            57,
+            10
+          ],
+          [
+            62,
+            206,
+            15
+          ],
+          [
+            17,
+            28,
+            8
+          ]
+        ],
+        "per_class_f1": [
+          0.4016393442622951,
+          0.7177700348432056,
+          0.18604651162790697
+        ]
+      }
+    },
+    "N3_s20261130": {
+      "path": "validation/predictions/N3_s20261130.jsonl",
+      "source_sha256": "b11833be8cbd1a0f261d93fe5f55ff08430a518f5e2c9faa5a6b0809fcd352f9",
+      "family": "VideoMAE",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.40837730894248025,
+        "accuracy": 0.5597345132743363,
+        "confusion_matrix": [
+          [
+            28,
+            73,
+            15
+          ],
+          [
+            51,
+            213,
+            19
+          ],
+          [
+            14,
+            27,
+            12
+          ]
+        ],
+        "per_class_f1": [
+          0.2679425837320574,
+          0.714765100671141,
+          0.24242424242424243
+        ]
+      }
+    },
+    "N3_s20261131": {
+      "path": "validation/predictions/N3_s20261131.jsonl",
+      "source_sha256": "b0a89839ec7de57153f93f460181638ab985b2729ca6ac62b2f07c742fca7b06",
+      "family": "VideoMAE",
+      "seed": 20261131,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.41321065944761987,
+        "accuracy": 0.5442477876106194,
+        "confusion_matrix": [
+          [
+            43,
+            55,
+            18
+          ],
+          [
+            68,
+            193,
+            22
+          ],
+          [
+            17,
+            26,
+            10
+          ]
+        ],
+        "per_class_f1": [
+          0.3524590163934426,
+          0.6929982046678635,
+          0.1941747572815534
+        ]
+      }
+    },
+    "Q-Frozen_s20261130": {
+      "path": "validation/predictions/Q-Frozen_s20261130.jsonl",
+      "source_sha256": "8d0a8161d771833b9a0d2bd97ece93b077ed2b258f74d112bf45a73e7c6df2cf",
+      "family": "Qwen3-VL",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.5718855218855219,
+        "accuracy": 0.6570796460176991,
+        "confusion_matrix": [
+          [
+            67,
+            35,
+            14
+          ],
+          [
+            70,
+            210,
+            3
+          ],
+          [
+            11,
+            22,
+            20
+          ]
+        ],
+        "per_class_f1": [
+          0.5075757575757576,
+          0.7636363636363637,
+          0.4444444444444444
+        ]
+      }
+    },
+    "Q-Lang_s20261130": {
+      "path": "validation/predictions/Q-Lang_s20261130.jsonl",
+      "source_sha256": "c476959da8ffdd2ae915cff0d986108b636238017908a2675796844dc2ec3bfc",
+      "family": "Qwen3-VL",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.5797462034896095,
+        "accuracy": 0.6880530973451328,
+        "confusion_matrix": [
+          [
+            60,
+            44,
+            12
+          ],
+          [
+            46,
+            232,
+            5
+          ],
+          [
+            11,
+            23,
+            19
+          ]
+        ],
+        "per_class_f1": [
+          0.5150214592274678,
+          0.7972508591065293,
+          0.42696629213483145
+        ]
+      }
+    },
+    "Q-LangVision_s20261130": {
+      "path": "validation/predictions/Q-LangVision_s20261130.jsonl",
+      "source_sha256": "33320d49c9fc943d25bded2a4331dd66d32d41d7e6cca9c7c399e83636a1511c",
+      "family": "Qwen3-VL",
+      "seed": 20261130,
+      "selection": "validation-selected checkpoint",
+      "reference_metrics": {
+        "macro_f1": 0.5636482422494178,
+        "accuracy": 0.6747787610619469,
+        "confusion_matrix": [
+          [
+            54,
+            43,
+            19
+          ],
+          [
+            45,
+            230,
+            8
+          ],
+          [
+            11,
+            21,
+            21
+          ]
+        ],
+        "per_class_f1": [
+          0.4778761061946903,
+          0.7972270363951474,
+          0.4158415841584158
+        ]
+      }
+    },
+    "QP1-Joint_s20261140": {
+      "path": "validation/predictions/QP1-Joint_s20261140.jsonl",
+      "source_sha256": "43794b4d8f352f0a1657571c4c49c9c9d534dbe29795adc429472755ac834158",
+      "family": "Qwen QP1",
+      "seed": 20261140,
+      "selection": "fixed epoch 10",
+      "reference_metrics": {
+        "macro_f1": 0.5068535206778969,
+        "class_f1": [
+          0.39263803680981596,
+          0.8035982008995503,
+          0.32432432432432434
+        ],
+        "class_precision": [
+          0.6808510638297872,
+          0.6979166666666666,
+          0.5714285714285714
+        ],
+        "class_recall": [
+          0.27586206896551724,
+          0.9469964664310954,
+          0.22641509433962265
+        ],
+        "accuracy": 0.6902654867256637,
+        "confusion_matrix": [
+          [
+            32,
+            78,
+            6
+          ],
+          [
+            12,
+            268,
+            3
+          ],
+          [
+            3,
+            38,
+            12
+          ]
+        ],
+        "class_support": [
+          116,
+          283,
+          53
+        ]
+      }
+    },
+    "QP1-Joint_s20261141": {
+      "path": "validation/predictions/QP1-Joint_s20261141.jsonl",
+      "source_sha256": "bed705efb3e6e33fa2638811990b37c846b799425fe7e9c1fe44cee55f61897a",
+      "family": "Qwen QP1",
+      "seed": 20261141,
+      "selection": "fixed epoch 10",
+      "reference_metrics": {
+        "macro_f1": 0.5202119719361099,
+        "class_f1": [
+          0.45977011494252873,
+          0.8151515151515152,
+          0.2857142857142857
+        ],
+        "class_precision": [
+          0.6896551724137931,
+          0.713527851458886,
+          0.5882352941176471
+        ],
+        "class_recall": [
+          0.3448275862068966,
+          0.950530035335689,
+          0.18867924528301888
+        ],
+        "accuracy": 0.7057522123893806,
+        "confusion_matrix": [
+          [
+            40,
+            70,
+            6
+          ],
+          [
+            13,
+            269,
+            1
+          ],
+          [
+            5,
+            38,
+            10
+          ]
+        ],
+        "class_support": [
+          116,
+          283,
+          53
+        ]
+      }
+    },
+    "QP1-Joint_s20261142": {
+      "path": "validation/predictions/QP1-Joint_s20261142.jsonl",
+      "source_sha256": "e8eb9ff1734ec875fdb4c4544f5955a48e639eb776321914ee1c3dca6dac80ad",
+      "family": "Qwen QP1",
+      "seed": 20261142,
+      "selection": "fixed epoch 10",
+      "reference_metrics": {
+        "macro_f1": 0.5086208019185116,
+        "class_f1": [
+          0.4093567251461988,
+          0.8066465256797583,
+          0.30985915492957744
+        ],
+        "class_precision": [
+          0.6363636363636364,
+          0.7044854881266491,
+          0.6111111111111112
+        ],
+        "class_recall": [
+          0.3017241379310345,
+          0.9434628975265018,
+          0.20754716981132076
+        ],
+        "accuracy": 0.6924778761061947,
+        "confusion_matrix": [
+          [
+            35,
+            74,
+            7
+          ],
+          [
+            16,
+            267,
+            0
+          ],
+          [
+            4,
+            38,
+            11
+          ]
+        ],
+        "class_support": [
+          116,
+          283,
+          53
+        ]
+      }
+    },
+    "QP1-Text_s20261140": {
+      "path": "validation/predictions/QP1-Text_s20261140.jsonl",
+      "source_sha256": "e02603d303bba202d9211e20d0cd205b8b20f378b5a6df65ada84aafd0927b3a",
+      "family": "Qwen QP1",
+      "seed": 20261140,
+      "selection": "fixed epoch 10",
+      "reference_metrics": {
+        "macro_f1": 0.3564213115221247,
+        "class_f1": [
+          0.13740458015267176,
+          0.7869318181818182,
+          0.14492753623188406
+        ],
+        "class_precision": [
+          0.6,
+          0.6579572446555819,
+          0.3125
+        ],
+        "class_recall": [
+          0.07758620689655173,
+          0.9787985865724381,
+          0.09433962264150944
+        ],
+        "accuracy": 0.6438053097345132,
+        "confusion_matrix": [
+          [
+            9,
+            97,
+            10
+          ],
+          [
+            5,
+            277,
+            1
+          ],
+          [
+            1,
+            47,
+            5
+          ]
+        ],
+        "class_support": [
+          116,
+          283,
+          53
+        ]
+      }
+    },
+    "QP1-Text_s20261141": {
+      "path": "validation/predictions/QP1-Text_s20261141.jsonl",
+      "source_sha256": "0d6f325565e86551be1d6c571a1f4b6feca3c4077e1bf1f1983be21ce68cb6c6",
+      "family": "Qwen QP1",
+      "seed": 20261141,
+      "selection": "fixed epoch 10",
+      "reference_metrics": {
+        "macro_f1": 0.3535933975161846,
+        "class_f1": [
+          0.17647058823529413,
+          0.7875354107648725,
+          0.0967741935483871
+        ],
+        "class_precision": [
+          0.6,
+          0.6572104018912529,
+          0.3333333333333333
+        ],
+        "class_recall": [
+          0.10344827586206896,
+          0.9823321554770318,
+          0.05660377358490566
+        ],
+        "accuracy": 0.6482300884955752,
+        "confusion_matrix": [
+          [
+            12,
+            98,
+            6
+          ],
+          [
+            5,
+            278,
+            0
+          ],
+          [
+            3,
+            47,
+            3
+          ]
+        ],
+        "class_support": [
+          116,
+          283,
+          53
+        ]
+      }
+    },
+    "QP1-Text_s20261142": {
+      "path": "validation/predictions/QP1-Text_s20261142.jsonl",
+      "source_sha256": "4bf68e9bbc31c2cfe8dbe5a1ff14c560f71330f2a2220ff41b8499dad59e407c",
+      "family": "Qwen QP1",
+      "seed": 20261142,
+      "selection": "fixed epoch 10",
+      "reference_metrics": {
+        "macro_f1": 0.3654241096322652,
+        "class_f1": [
+          0.1791044776119403,
+          0.788135593220339,
+          0.12903225806451613
+        ],
+        "class_precision": [
+          0.6666666666666666,
+          0.6564705882352941,
+          0.4444444444444444
+        ],
+        "class_recall": [
+          0.10344827586206896,
+          0.9858657243816255,
+          0.07547169811320754
+        ],
+        "accuracy": 0.6526548672566371,
+        "confusion_matrix": [
+          [
+            12,
+            99,
+            5
+          ],
+          [
+            4,
+            279,
+            0
+          ],
+          [
+            2,
+            47,
+            4
+          ]
+        ],
+        "class_support": [
+          116,
+          283,
+          53
+        ]
+      }
+    },
+    "P2_Q-LangVision_s20261140": {
+      "path": "validation/predictions/P2_Q-LangVision_s20261140.jsonl",
+      "source_sha256": "3634425da2c43b70bb321eddd5dc392dbedfc4428b86d8e08ac492029ef45ba4",
+      "family": "Qwen P2",
+      "seed": 20261140,
+      "selection": "fixed epoch 10 readout refit",
+      "reference_metrics": {
+        "macro_f1": 0.5533681189111901,
+        "class_f1": [
+          0.4606741573033708,
+          0.8148148148148148,
+          0.38461538461538464
+        ],
+        "class_precision": [
+          0.6612903225806451,
+          0.7232876712328767,
+          0.6
+        ],
+        "class_recall": [
+          0.35344827586206895,
+          0.9328621908127208,
+          0.2830188679245283
+        ],
+        "accuracy": 0.7079646017699115,
+        "confusion_matrix": [
+          [
+            41,
+            68,
+            7
+          ],
+          [
+            16,
+            264,
+            3
+          ],
+          [
+            5,
+            33,
+            15
+          ]
+        ]
+      }
+    },
+    "P2_Q-LangVision_s20261141": {
+      "path": "validation/predictions/P2_Q-LangVision_s20261141.jsonl",
+      "source_sha256": "9722e9242a0c213c59bf4ee3722a13744170379f0c8d8d02810165f2816186c7",
+      "family": "Qwen P2",
+      "seed": 20261141,
+      "selection": "fixed epoch 10 readout refit",
+      "reference_metrics": {
+        "macro_f1": 0.5215908772064546,
+        "class_f1": [
+          0.45901639344262296,
+          0.8116385911179173,
+          0.29411764705882354
+        ],
+        "class_precision": [
+          0.6268656716417911,
+          0.7162162162162162,
+          0.6666666666666666
+        ],
+        "class_recall": [
+          0.3620689655172414,
+          0.9363957597173145,
+          0.18867924528301888
+        ],
+        "accuracy": 0.7013274336283186,
+        "confusion_matrix": [
+          [
+            42,
+            69,
+            5
+          ],
+          [
+            18,
+            265,
+            0
+          ],
+          [
+            7,
+            36,
+            10
+          ]
+        ]
+      }
+    },
+    "P2_Q-LangVision_s20261142": {
+      "path": "validation/predictions/P2_Q-LangVision_s20261142.jsonl",
+      "source_sha256": "72cb9216f51110bd3b7961dd29bbec6efd99679a02a7c71d42f1708dbfc918e3",
+      "family": "Qwen P2",
+      "seed": 20261142,
+      "selection": "fixed epoch 10 readout refit",
+      "reference_metrics": {
+        "macro_f1": 0.5433188066324283,
+        "class_f1": [
+          0.4607329842931937,
+          0.8081123244929798,
+          0.3611111111111111
+        ],
+        "class_precision": [
+          0.5866666666666667,
+          0.723463687150838,
+          0.6842105263157895
+        ],
+        "class_recall": [
+          0.3793103448275862,
+          0.9151943462897526,
+          0.24528301886792453
+        ],
+        "accuracy": 0.6991150442477876,
+        "confusion_matrix": [
+          [
+            44,
+            66,
+            6
+          ],
+          [
+            24,
+            259,
+            0
+          ],
+          [
+            7,
+            33,
+            13
+          ]
+        ]
+      }
+    },
+    "P2_Q-Lang_s20261140": {
+      "path": "validation/predictions/P2_Q-Lang_s20261140.jsonl",
+      "source_sha256": "2f2b799135900d944bad22468b189cec5ac4201f7de6cc92e8128925e96028ea",
+      "family": "Qwen P2",
+      "seed": 20261140,
+      "selection": "fixed epoch 10 readout refit",
+      "reference_metrics": {
+        "macro_f1": 0.5422155120743618,
+        "class_f1": [
+          0.43575418994413406,
+          0.8111455108359134,
+          0.379746835443038
+        ],
+        "class_precision": [
+          0.6190476190476191,
+          0.721763085399449,
+          0.5769230769230769
+        ],
+        "class_recall": [
+          0.33620689655172414,
+          0.9257950530035336,
+          0.2830188679245283
+        ],
+        "accuracy": 0.6991150442477876,
+        "confusion_matrix": [
+          [
+            39,
+            69,
+            8
+          ],
+          [
+            18,
+            262,
+            3
+          ],
+          [
+            6,
+            32,
+            15
+          ]
+        ]
+      }
+    },
+    "P2_Q-Lang_s20261141": {
+      "path": "validation/predictions/P2_Q-Lang_s20261141.jsonl",
+      "source_sha256": "df2af73c33c37edd84a8856a6c104144d4e9b25e5dfbe3cc470e2f27afcdc568",
+      "family": "Qwen P2",
+      "seed": 20261141,
+      "selection": "fixed epoch 10 readout refit",
+      "reference_metrics": {
+        "macro_f1": 0.5172947988128254,
+        "class_f1": [
+          0.45161290322580644,
+          0.8061538461538461,
+          0.29411764705882354
+        ],
+        "class_precision": [
+          0.6,
+          0.7138964577656676,
+          0.6666666666666666
+        ],
+        "class_recall": [
+          0.3620689655172414,
+          0.9257950530035336,
+          0.18867924528301888
+        ],
+        "accuracy": 0.6946902654867256,
+        "confusion_matrix": [
+          [
+            42,
+            69,
+            5
+          ],
+          [
+            21,
+            262,
+            0
+          ],
+          [
+            7,
+            36,
+            10
+          ]
+        ]
+      }
+    },
+    "P2_Q-Lang_s20261142": {
+      "path": "validation/predictions/P2_Q-Lang_s20261142.jsonl",
+      "source_sha256": "7f123a75be77b08fc72c372d003b8bf0cc2187543165f248c8bc4ddfba5667a8",
+      "family": "Qwen P2",
+      "seed": 20261142,
+      "selection": "fixed epoch 10 readout refit",
+      "reference_metrics": {
+        "macro_f1": 0.5410491226182792,
+        "class_f1": [
+          0.4607329842931937,
+          0.80625,
+          0.3561643835616438
+        ],
+        "class_precision": [
+          0.5866666666666667,
+          0.7226890756302521,
+          0.65
+        ],
+        "class_recall": [
+          0.3793103448275862,
+          0.911660777385159,
+          0.24528301886792453
+        ],
+        "accuracy": 0.6969026548672567,
+        "confusion_matrix": [
+          [
+            44,
+            65,
+            7
+          ],
+          [
+            25,
+            258,
+            0
+          ],
+          [
+            6,
+            34,
+            13
+          ]
+        ]
+      }
+    },
+    "Q-Frozen_original_epoch10": {
+      "path": "validation/predictions/Q-Frozen_original_epoch10.jsonl",
+      "source_sha256": "0f67c8ad224801f8a893f5b1eabdb187024e30fa92fa20b4008be5405281300d",
+      "family": "Qwen adaptation",
+      "seed": 20261130,
+      "selection": "original epoch 10 adaptation head",
+      "reference_metrics": {
+        "macro_f1": 0.5043644986745293,
+        "class_f1": [
+          0.39520958083832336,
+          0.8035982008995503,
+          0.3142857142857143
+        ],
+        "class_precision": [
+          0.6470588235294118,
+          0.6979166666666666,
+          0.6470588235294118
+        ],
+        "class_recall": [
+          0.28448275862068967,
+          0.9469964664310954,
+          0.20754716981132076
+        ],
+        "accuracy": 0.6902654867256637,
+        "confusion_matrix": [
+          [
+            33,
+            77,
+            6
+          ],
+          [
+            15,
+            268,
+            0
+          ],
+          [
+            3,
+            39,
+            11
+          ]
+        ]
+      }
+    },
+    "Q-Lang_original_epoch10": {
+      "path": "validation/predictions/Q-Lang_original_epoch10.jsonl",
+      "source_sha256": "b9637836a801dbec0f2b0d57fff1870e33ef682610fc3106a0de3a43061ab139",
+      "family": "Qwen adaptation",
+      "seed": 20261130,
+      "selection": "original epoch 10 adaptation head",
+      "reference_metrics": {
+        "macro_f1": 0.5388762836168165,
+        "class_f1": [
+          0.45161290322580644,
+          0.8136645962732919,
+          0.35135135135135137
+        ],
+        "class_precision": [
+          0.6,
+          0.7257617728531855,
+          0.6190476190476191
+        ],
+        "class_recall": [
+          0.3620689655172414,
+          0.9257950530035336,
+          0.24528301886792453
+        ],
+        "accuracy": 0.7013274336283186,
+        "confusion_matrix": [
+          [
+            42,
+            67,
+            7
+          ],
+          [
+            20,
+            262,
+            1
+          ],
+          [
+            8,
+            32,
+            13
+          ]
+        ]
+      }
+    },
+    "Q-LangVision_original_epoch10": {
+      "path": "validation/predictions/Q-LangVision_original_epoch10.jsonl",
+      "source_sha256": "1dd3f434067fe295c80be9a44f8cb72811bf1c9c1672274897a7ca9b00e275dc",
+      "family": "Qwen adaptation",
+      "seed": 20261130,
+      "selection": "original epoch 10 adaptation head",
+      "reference_metrics": {
+        "macro_f1": 0.545906062859024,
+        "class_f1": [
+          0.46236559139784944,
+          0.8142414860681114,
+          0.3611111111111111
+        ],
+        "class_precision": [
+          0.6142857142857143,
+          0.7245179063360881,
+          0.6842105263157895
+        ],
+        "class_recall": [
+          0.3706896551724138,
+          0.9293286219081273,
+          0.24528301886792453
+        ],
+        "accuracy": 0.7057522123893806,
+        "confusion_matrix": [
+          [
+            43,
+            67,
+            6
+          ],
+          [
+            20,
+            263,
+            0
+          ],
+          [
+            7,
+            33,
+            13
+          ]
+        ]
+      }
+    },
+    "N3_full_20261230": {
+      "path": "validation/predictions/N3_full_20261230.jsonl",
+      "source_sha256": "39d8b960b02f730f158c13ce26544b900c578c5940bcbb9ed9cce1ba8787efd9",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261230,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3392906647,
+        "accuracy": 0.6017699115,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_full_20261231": {
+      "path": "validation/predictions/N3_full_20261231.jsonl",
+      "source_sha256": "e52143e1e76d8a5e6586c8439375abf6dc50def7ffacdee89dd1464fd7f83d95",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261231,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.36438263229999995,
+        "accuracy": 0.610619469,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_full_20261232": {
+      "path": "validation/predictions/N3_full_20261232.jsonl",
+      "source_sha256": "a4143a1c38ed459a1c543af681c4bec58d2bfa113cbf5249852beb0153617dad",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261232,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.34631294840000004,
+        "accuracy": 0.5907079646,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_mean_20261230": {
+      "path": "validation/predictions/N3_mean_20261230.jsonl",
+      "source_sha256": "900aeb17d98b4df88897d5824dcd393d4211bc9239609ecbf90ff6b1677dccd3",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261230,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3649350649,
+        "accuracy": 0.5442477876,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_mean_20261231": {
+      "path": "validation/predictions/N3_mean_20261231.jsonl",
+      "source_sha256": "4538990eebc779c52019e96206cb44bc0d87df90ae966a675002d4f968c108bb",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261231,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3547602183,
+        "accuracy": 0.5973451327,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_mean_20261232": {
+      "path": "validation/predictions/N3_mean_20261232.jsonl",
+      "source_sha256": "20ba3b3ee7bea4db0003880ed39939d1df595c2ed2dd6f7d5669db4ff418a05f",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261232,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3613832749,
+        "accuracy": 0.5951327434,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_null_20261230": {
+      "path": "validation/predictions/N3_null_20261230.jsonl",
+      "source_sha256": "e703c69f93fe568b5c96a74114309c924401988baa26fa59cb6794fffeb643c2",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261230,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3653146326,
+        "accuracy": 0.5840707965,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_null_20261231": {
+      "path": "validation/predictions/N3_null_20261231.jsonl",
+      "source_sha256": "e85ae16eccad84fd0bc95a5194dc898836b322f3da7986c67cffc83b5db80617",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261231,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.34823970699999995,
+        "accuracy": 0.5818584071,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_null_20261232": {
+      "path": "validation/predictions/N3_null_20261232.jsonl",
+      "source_sha256": "d08933d81958f7aba9f14374bca5bc1dc1b62afa2b9829bfea83769d613e0f2e",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261232,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3878422313,
+        "accuracy": 0.5818584071,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_queryoff_20261230": {
+      "path": "validation/predictions/N3_queryoff_20261230.jsonl",
+      "source_sha256": "75da97e11dd40d2db1cc4a21acf40ed209dbee647f32d3d5fbc26b39bf848347",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261230,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3811537131,
+        "accuracy": 0.5840707965,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_queryoff_20261231": {
+      "path": "validation/predictions/N3_queryoff_20261231.jsonl",
+      "source_sha256": "33111d26e082b517a86bd4bd1f446d43672bcf13c2f68e56a68aa0248a081da1",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261231,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.35302253299999997,
+        "accuracy": 0.5774336283,
+        "precision_rounded_digits": 8
+      }
+    },
+    "N3_queryoff_20261232": {
+      "path": "validation/predictions/N3_queryoff_20261232.jsonl",
+      "source_sha256": "8d3814b92f38cb94658dcc22534155f7c6aea5afa2c38567823958b71c067fa2",
+      "family": "N3 fixed-epoch control",
+      "seed": 20261232,
+      "selection": "fixed epoch 30",
+      "reference_metrics": {
+        "macro_f1": 0.3513582084,
+        "accuracy": 0.5818584071,
+        "precision_rounded_digits": 8
+      }
+    }
+  }
+}

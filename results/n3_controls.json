@@ -1,0 +1,204 @@
+{
+  "study": "N3 spatial readout controls with fixed training duration",
+  "partition": "Action- and scene-separated development validation",
+  "training_pairs": 1977,
+  "validation_pairs": 452,
+  "seeds": [
+    20261230,
+    20261231,
+    20261232
+  ],
+  "class_order": [
+    "violated",
+    "followed",
+    "CBD"
+  ],
+  "epochs": 30,
+  "updates_per_run": 930,
+  "parameters_per_head": 358658,
+  "units": "scores in percent; paired contrasts in percentage points",
+  "controls": {
+    "full": "N3 with original rule-conditioned spatial queries.",
+    "queryoff": "Remove rule vector from spatial queries. Retain learned queries and direct rule-to-classifier path.",
+    "mean": "Pool by valid-cell coverage at each position. Retain temporal statistics and rule-to-classifier path.",
+    "null": "Zero visual features; fix times, duration, coverage and validity identically across videos. Retain rule-to-classifier path."
+  },
+  "main_contrast": "full minus queryoff",
+  "secondary_contrasts": [
+    "full minus mean",
+    "full minus null"
+  ],
+  "bootstrap": {
+    "action_blocks": 26,
+    "resamples": 2000,
+    "level": 0.95,
+    "paired_across_arms_and_seeds": true
+  },
+  "summary": {
+    "full": {
+      "macro_by_seed_pct": [
+        33.929066473898104,
+        36.438263229308006,
+        34.63129484434451
+      ],
+      "macro_mean_pct": 34.99954151585021,
+      "macro_sd_pp": 1.2944965421530323,
+      "acc_mean_pct": 60.103244837758105,
+      "precision_mean_pct": [
+        35.988174686804825,
+        65.23966989083267,
+        17.057387057387054
+      ],
+      "recall_mean_pct": [
+        17.241379310344826,
+        88.10365135453473,
+        4.40251572327044
+      ],
+      "f1_mean_pct": [
+        23.058848480789408,
+        74.94400625272975,
+        6.995769814031448
+      ]
+    },
+    "queryoff": {
+      "macro_by_seed_pct": [
+        38.11537131358864,
+        35.3022533022533,
+        35.13582084199957
+      ],
+      "macro_mean_pct": 36.184481819280506,
+      "macro_sd_pp": 1.6742686822546335,
+      "acc_mean_pct": 58.11209439528023,
+      "precision_mean_pct": [
+        34.34343434343434,
+        65.59684727660365,
+        15.333333333333332
+      ],
+      "recall_mean_pct": [
+        18.67816091954023,
+        83.51001177856303,
+        8.80503144654088
+      ],
+      "f1_mean_pct": [
+        24.09903202132466,
+        73.47435897435899,
+        10.980054462157867
+      ]
+    },
+    "mean": {
+      "macro_by_seed_pct": [
+        36.49350649350649,
+        35.47602182548358,
+        36.13832748899331
+      ],
+      "macro_mean_pct": 36.035951935994454,
+      "macro_sd_pp": 0.5164100384426011,
+      "acc_mean_pct": 57.89085545722714,
+      "precision_mean_pct": [
+        33.23740840903312,
+        65.45522426539684,
+        17.734204793028322
+      ],
+      "recall_mean_pct": [
+        18.965517241379313,
+        83.15665488810366,
+        8.176100628930817
+      ],
+      "f1_mean_pct": [
+        23.837733382911356,
+        73.20012816230668,
+        11.069994262765348
+      ]
+    },
+    "null": {
+      "macro_by_seed_pct": [
+        36.53146325923666,
+        34.82397070116368,
+        38.78422312787932
+      ],
+      "macro_mean_pct": 36.713219029426554,
+      "macro_sd_pp": 1.9863726213439354,
+      "acc_mean_pct": 58.259587020648965,
+      "precision_mean_pct": [
+        36.04599813545184,
+        65.58247064264575,
+        15.177224736048267
+      ],
+      "recall_mean_pct": [
+        23.85057471264368,
+        82.09658421672556,
+        6.289308176100629
+      ],
+      "f1_mean_pct": [
+        28.68285547294628,
+        72.90653129594763,
+        8.550270319385762
+      ]
+    }
+  },
+  "full_minus": {
+    "queryoff": {
+      "per_seed_pp": [
+        -4.18630483969053,
+        1.1360099270547042,
+        -0.5045259976550587
+      ],
+      "mean_pp": -1.184940303430295,
+      "action_block_95_pp": [
+        -3.3902033275792234,
+        1.0612857179765038
+      ],
+      "consistent_positive": false
+    },
+    "mean": {
+      "per_seed_pp": [
+        -2.5644400196083827,
+        0.9622414038244265,
+        -1.507032644648798
+      ],
+      "mean_pp": -1.0364104201442514,
+      "action_block_95_pp": [
+        -3.357257883337156,
+        1.0954984256553173
+      ],
+      "consistent_positive": false
+    },
+    "null": {
+      "per_seed_pp": [
+        -2.6023967853385566,
+        1.6142925281443232,
+        -4.152928283534813
+      ],
+      "mean_pp": -1.713677513576349,
+      "action_block_95_pp": [
+        -4.684661957931737,
+        1.1152195729992953
+      ],
+      "consistent_positive": false
+    }
+  },
+  "both_correct_fixed_26_pairs": {
+    "full": [
+      0,
+      0,
+      1
+    ],
+    "queryoff": [
+      0,
+      0,
+      0
+    ],
+    "mean": [
+      0,
+      0,
+      0
+    ],
+    "null": [
+      0,
+      0,
+      0
+    ]
+  },
+  "wall_seconds_cached_training_job": 561.7166302204132,
+  "peak_allocated_MiB_with_cache": 5496.20556640625
+}

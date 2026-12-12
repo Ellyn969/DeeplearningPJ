@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or experimental evidence, please cite the accompanying report and relevant upstream datasets and models."
+title: "Pretrained Representations and Adaptation for Rule-Level Video Physics Evaluation"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Weiran
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+url: "https://github.com/Ellyn969/dl-report"

@@ -1,0 +1,240 @@
+{
+  "hardware_comparison": "actual deployments, not matched-hardware benchmark",
+  "videomae_parameters": 109606674,
+  "autoeval_parameters_including_lora": 7232587776,
+  "trainable_parameters": {
+    "videomae_n3": 358658,
+    "autoeval_lora": 79953920
+  },
+  "cache": {
+    "spatial_bytes_per_video": 4823408,
+    "videos": 906,
+    "all_spatial_bytes": 4370007648,
+    "text_bytes_per_rule_tensor": 1536
+  },
+  "scenarios": {
+    "new_video": {
+      "summary": {
+        "n": 72,
+        "mean_ms": 832.6786893747138,
+        "median_ms": 612.350294002681,
+        "p95_ms": 1396.637876002933,
+        "min_ms": 495.6357199989725,
+        "max_ms": 1457.7599140029633,
+        "sequential_requests_per_second": 1.2009434284320804
+      },
+      "allocated_peak_mib": 887.7470703125,
+      "reserved_peak_mib": 1072.0,
+      "scope": "raw local file + raw rule through preprocessing, FP32 encoders, FP16 spatial features, FP32 N3 to CPU probabilities",
+      "stage_mean_ms": {
+        "decode_s": 285.00471820845837,
+        "head_pack_transfer_output_s": 3.582473652790618,
+        "pool_transfer_geometry_s": 6.5293619583018065,
+        "preprocess_s": 298.39189298622335,
+        "text_tokenize_encode_s": 2.6028969726515547,
+        "vision_transfer_forward_s": 226.31397472236537
+      }
+    },
+    "cached_video_new_rule": {
+      "summary": {
+        "n": 240,
+        "mean_ms": 5.601256616500905,
+        "median_ms": 5.438750999019248,
+        "p95_ms": 6.9318459452915695,
+        "min_ms": 4.7252669974113815,
+        "max_ms": 7.991322003363166,
+        "sequential_requests_per_second": 178.53136688186555
+      },
+      "allocated_peak_mib": 115.2041015625,
+      "reserved_peak_mib": 128.0,
+      "scope": "spatial safetensors + metadata file read, raw rule encoding, head to CPU probabilities; vision unloaded",
+      "stage_mean_ms": {
+        "feature_disk_read_s": 0.455072778762163,
+        "head_pack_transfer_output_s": 3.0501602749912613,
+        "text_tokenize_encode_s": 2.0930461375125256
+      }
+    },
+    "cached_video_known_rule": {
+      "summary": {
+        "n": 240,
+        "mean_ms": 3.433645057945493,
+        "median_ms": 3.3398155028407928,
+        "p95_ms": 4.407422250733359,
+        "min_ms": 2.6931789980153553,
+        "max_ms": 5.360798997571692,
+        "sequential_requests_per_second": 291.235693592146
+      },
+      "allocated_peak_mib": 28.5185546875,
+      "reserved_peak_mib": 44.0,
+      "scope": "spatial safetensors + metadata read, known rule vector in CPU RAM, head to CPU probabilities; both encoders unloaded",
+      "stage_mean_ms": {
+        "feature_disk_read_s": 0.44152838760661933,
+        "head_pack_transfer_output_s": 2.988366479379086
+      }
+    },
+    "ram_cached_known_rule": {
+      "summary": {
+        "n": 240,
+        "mean_ms": 2.395665721057109,
+        "median_ms": 2.276652001455659,
+        "p95_ms": 3.105651848454727,
+        "min_ms": 1.9941819991800003,
+        "max_ms": 4.034432000480592,
+        "sequential_requests_per_second": 417.42050704751125
+      },
+      "allocated_peak_mib": 28.5185546875,
+      "reserved_peak_mib": 44.0,
+      "scope": "features and known rule already in CPU RAM; host-to-device + head + CPU probabilities; both encoders unloaded",
+      "stage_mean_ms": {
+        "head_pack_transfer_output_s": 2.3929596081567674
+      }
+    }
+  },
+  "autoeval_single_request_latency": null,
+  "cross_model_latency_speedup_claim_supported": false,
+  "videomae_hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "qwen_hardware": "NVIDIA A800",
+  "qwen": {
+    "Q-Frozen": {
+      "completed_predictions": 36,
+      "best_epoch": 5,
+      "processor_load_seconds": 1.0661192970001139,
+      "model_load_audit_restore_seconds": 17.62177361400245,
+      "timing_scope": "batch1; original file read and two-pass decode every call; OS page cache uncontrolled; no joint feature cache",
+      "model_load_timing_includes_full_official_tensor_audit": true,
+      "cost_summary": {
+        "video_read_decode_seconds": {
+          "mean": 0.43345904230530624,
+          "minimum": 0.14709841799776768,
+          "maximum": 1.067000057999394
+        },
+        "media_integrity_hash_seconds": {
+          "mean": 0.000544810833465211,
+          "minimum": 0.00021637700046994723,
+          "maximum": 0.0011905749997822568
+        },
+        "processor_collate_seconds": {
+          "mean": 0.33610662641624206,
+          "minimum": 0.260715374002757,
+          "maximum": 0.5011826869995275
+        },
+        "transfer_seconds": {
+          "mean": 0.013823997944705802,
+          "minimum": 0.010891186000662856,
+          "maximum": 0.02281277500151191
+        },
+        "backbone_forward_seconds": {
+          "mean": 0.34998341991670007,
+          "minimum": 0.2900776750029763,
+          "maximum": 0.40417085099761607
+        },
+        "classifier_output_seconds": {
+          "mean": 0.00019633066626233308,
+          "minimum": 0.000165174002177082,
+          "maximum": 0.000288527000520844
+        },
+        "end_to_end_seconds": {
+          "mean": 1.1358110140833257,
+          "minimum": 0.7962677510004141,
+          "maximum": 1.9622853210021276
+        }
+      },
+      "measured_peak_allocated_mib": 9365.80419921875,
+      "measured_peak_reserved_mib": 9942.0
+    },
+    "Q-Lang": {
+      "completed_predictions": 36,
+      "best_epoch": 5,
+      "processor_load_seconds": 0.6602670370011765,
+      "model_load_audit_restore_seconds": 16.09571607700127,
+      "timing_scope": "batch1; original file read and two-pass decode every call; OS page cache uncontrolled; no joint feature cache",
+      "model_load_timing_includes_full_official_tensor_audit": true,
+      "cost_summary": {
+        "video_read_decode_seconds": {
+          "mean": 0.4423713168061012,
+          "minimum": 0.14690748400244047,
+          "maximum": 1.1120841020019725
+        },
+        "media_integrity_hash_seconds": {
+          "mean": 0.0005693170277380785,
+          "minimum": 0.00021524700059671886,
+          "maximum": 0.0012899829998787027
+        },
+        "processor_collate_seconds": {
+          "mean": 0.35451746558313363,
+          "minimum": 0.2608670930021617,
+          "maximum": 0.5336404530025902
+        },
+        "transfer_seconds": {
+          "mean": 0.015645494722169435,
+          "minimum": 0.011168749999342253,
+          "maximum": 0.024006826999539044
+        },
+        "backbone_forward_seconds": {
+          "mean": 0.3937675920000806,
+          "minimum": 0.3270121540008404,
+          "maximum": 0.44757047099847114
+        },
+        "classifier_output_seconds": {
+          "mean": 0.00022808897241096324,
+          "minimum": 0.00016826700084493496,
+          "maximum": 0.00030047200198168866
+        },
+        "end_to_end_seconds": {
+          "mean": 1.2090625897227356,
+          "minimum": 0.828493436001736,
+          "maximum": 2.073375219002628
+        }
+      },
+      "measured_peak_allocated_mib": 9388.30419921875,
+      "measured_peak_reserved_mib": 9964.0
+    },
+    "Q-LangVision": {
+      "completed_predictions": 36,
+      "best_epoch": 5,
+      "processor_load_seconds": 0.6837237309991906,
+      "model_load_audit_restore_seconds": 17.409640734000277,
+      "timing_scope": "batch1; original file read and two-pass decode every call; OS page cache uncontrolled; no joint feature cache",
+      "model_load_timing_includes_full_official_tensor_audit": true,
+      "cost_summary": {
+        "video_read_decode_seconds": {
+          "mean": 0.4477882149721053,
+          "minimum": 0.1532022470019001,
+          "maximum": 1.1143413380013953
+        },
+        "media_integrity_hash_seconds": {
+          "mean": 0.0005917670551854018,
+          "minimum": 0.00021559499873546883,
+          "maximum": 0.0013273689983179793
+        },
+        "processor_collate_seconds": {
+          "mean": 0.36491810841673417,
+          "minimum": 0.2671630919976451,
+          "maximum": 0.5839225409981736
+        },
+        "transfer_seconds": {
+          "mean": 0.015411592055796872,
+          "minimum": 0.011216192997380858,
+          "maximum": 0.019566307000786765
+        },
+        "backbone_forward_seconds": {
+          "mean": 0.3997884857778142,
+          "minimum": 0.3312862730017514,
+          "maximum": 0.46416003400008776
+        },
+        "classifier_output_seconds": {
+          "mean": 0.00023558141674584476,
+          "minimum": 0.0001663510010985192,
+          "maximum": 0.0004057580008520745
+        },
+        "end_to_end_seconds": {
+          "mean": 1.230649399417113,
+          "minimum": 0.8453709200002777,
+          "maximum": 2.1568376880022697
+        }
+      },
+      "measured_peak_allocated_mib": 9389.05419921875,
+      "measured_peak_reserved_mib": 10360.0
+    }
+  }
+}

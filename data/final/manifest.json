@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "release": "final",
+  "class_names": [
+    "violated",
+    "followed",
+    "cannot_be_determined"
+  ],
+  "files": {
+    "bootstrap_blocks.json": "c60b2f417c1de93f669138ea47d1137bcb41e1a203cef8ec402b74c9e16b8b9f",
+    "bootstrap_indices.npy": "eb7c094b1b7f800b13983393e0c4773de0dc465041cf3db6cc71e5c944473082",
+    "test.jsonl": "b146ab4d2ac95ff57ae927cb2a5a0e026dc237460697741c8846e4f5df9b6546",
+    "timestamps/commons_bowl_5c66a2b02939_window_0_6_v1.json": "866ee621299af89f16c24d98c14a0581de9a5dde0ffb54ac0eaf2e92712b9f3e",
+    "timestamps/commons_syrup_d49a65ca8533_window_17_23_v1.json": "c53376cb3225a54c229278f98f2f1b75b0bbbded917e9ac9de4611a12e5210ca",
+    "train.jsonl": "600daf140fd2823221756083dd11f1a7e24399a2b1a2d374e60d99b9a8aab91d",
+    "validation.jsonl": "fbd92d2a6ecf364489fca3cb1703f14be8c10e3f387c81e94917e18951a8a368",
+    "videos.jsonl": "43dc2516020a896cde1c496bac72cfecfe218af532f103c99a792cadf537dd38"
+  },
+  "statistics": {
+    "train": {
+      "pairs": 1977,
+      "videos": 743,
+      "action_blocks": 76,
+      "label_counts": {
+        "0": 333,
+        "1": 1468,
+        "2": 176
+      },
+      "human_reviewed_pairs": 290
+    },
+    "validation": {
+      "pairs": 452,
+      "videos": 163,
+      "action_blocks": 26,
+      "label_counts": {
+        "0": 116,
+        "1": 283,
+        "2": 53
+      },
+      "human_reviewed_pairs": 452
+    },
+    "test": {
+      "pairs": 319,
+      "videos": 130,
+      "action_blocks": 22,
+      "label_counts": {
+        "0": 80,
+        "1": 212,
+        "2": 27
+      },
+      "human_reviewed_pairs": 319
+    }
+  },
+  "source_identity_sha256": {
+    "development_rules": "261c7eecb4ed04c1fabb9b31bfca35b2cb6b507d649eb79077ad637091b611ca",
+    "development_videos": "b2d7d8952b5ea3e5f44e797bf1b4d0009edea5cf26711a0ec56355b205b5d99f",
+    "development_freeze_receipt": "4b0a77e8a7018f23d8d416387a80c6efaea0fb3615741846c2a1dcc29d3bbe9c",
+    "test_gold": "44c211de9e1aaa6059cbdae14c058808d716a4b65fe39ce3977b766d3c17baf3",
+    "test_inputs": "7fa10afaa93576541b2be149a8b11e47453828506277913042f2739e59eecb22"
+  },
+  "export_semantics": "Final sample IDs, rule text, labels, split/group assignments, video hashes and ordering are unchanged. Public paths and compact provenance replace private workflow metadata. This is a new export identity, not a rewritten historical freeze receipt.",
+  "test_use": "Held out from evaluator training and model selection; source-label-visible human review.",
+  "bootstrap": {
+    "unit": "action_block",
+    "replicates": 2000,
+    "seed": 20261116,
+    "indices": "bootstrap_indices.npy",
+    "blocks": "bootstrap_blocks.json"
+  }
+}

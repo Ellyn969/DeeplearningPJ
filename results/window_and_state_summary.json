@@ -1,0 +1,1288 @@
+{
+  "videomae_window": {
+    "independent_videos": 3,
+    "independent_action_blocks": 3,
+    "seeds": 2,
+    "conditions_per_case_seed": 11,
+    "case_forwards": 66,
+    "batch_forwards": 22,
+    "groups": {
+      "mask": {
+        "comparisons": 48,
+        "argmax_changes": 0,
+        "max_probability_abs_delta": 0.19499284029006958
+      },
+      "coverage_only_attention": {
+        "comparisons": 6,
+        "argmax_changes": 0,
+        "max_probability_abs_delta": 0.04662221670150757
+      },
+      "spatial_permutation": {
+        "comparisons": 6,
+        "argmax_changes": 0,
+        "max_probability_abs_delta": 5.960464477539063e-08
+      }
+    },
+    "replay_max_abs_probability_difference": 1.1920928955078125e-07,
+    "original_labels": [
+      1,
+      0,
+      1
+    ],
+    "original_predictions_by_seed": {
+      "20261130": [
+        1,
+        0,
+        1
+      ],
+      "20261131": [
+        1,
+        1,
+        2
+      ]
+    },
+    "label_map": {
+      "0": "violated",
+      "1": "followed",
+      "2": "CBD"
+    },
+    "case_1_fixed_window_comparison": [
+      {
+        "seed": 20261130,
+        "leave_w1_out": {
+          "p_followed": 0.8835623264312744,
+          "delta_p_followed": 0.05527764558792114
+        },
+        "leave_w3_out": {
+          "p_followed": 0.7487589120864868,
+          "delta_p_followed": -0.07952576875686646
+        },
+        "only_w1": {
+          "p_followed": 0.8242161273956299,
+          "delta_p_followed": -0.004068553447723389
+        },
+        "only_w3": {
+          "p_followed": 0.9583653211593628,
+          "delta_p_followed": 0.13008064031600952
+        }
+      },
+      {
+        "seed": 20261131,
+        "leave_w1_out": {
+          "p_followed": 0.563624918460846,
+          "delta_p_followed": 0.026357412338256836
+        },
+        "leave_w3_out": {
+          "p_followed": 0.5164926052093506,
+          "delta_p_followed": -0.020774900913238525
+        },
+        "only_w1": {
+          "p_followed": 0.5086179375648499,
+          "delta_p_followed": -0.028649568557739258
+        },
+        "only_w3": {
+          "p_followed": 0.6055186986923218,
+          "delta_p_followed": 0.06825119256973267
+        }
+      }
+    ],
+    "scope": "Fixed TRAIN examples. Masked or attention intervention conditions have no classification gold.",
+    "foot_stone_probabilities": {
+      "20261130": {
+        "original": [
+          0.004839092958718538,
+          0.8282846808433533,
+          0.16687621176242828
+        ],
+        "leave_w1_out": [
+          0.0061689880676567554,
+          0.8835623264312744,
+          0.11026860773563385
+        ],
+        "leave_w3_out": [
+          0.004052417818456888,
+          0.7487589120864868,
+          0.24718870222568512
+        ],
+        "only_w1": [
+          0.0023479952942579985,
+          0.8242161273956299,
+          0.17343591153621674
+        ],
+        "only_w3": [
+          0.009440485388040543,
+          0.9583653211593628,
+          0.03219423443078995
+        ]
+      },
+      "20261131": {
+        "original": [
+          0.10014351457357407,
+          0.5372675061225891,
+          0.3625890016555786
+        ],
+        "leave_w1_out": [
+          0.09764988720417023,
+          0.563624918460846,
+          0.33872514963150024
+        ],
+        "leave_w3_out": [
+          0.10682277381420135,
+          0.5164926052093506,
+          0.37668466567993164
+        ],
+        "only_w1": [
+          0.1436263620853424,
+          0.5086179375648499,
+          0.34775570034980774
+        ],
+        "only_w3": [
+          0.09687025099992752,
+          0.6055186986923218,
+          0.29761096835136414
+        ]
+      }
+    }
+  },
+  "videomae_state": {
+    "fold_count": 6,
+    "scope": "Exploratory probe within N3 training-data exposure; not unseen-system action generalization.",
+    "arms": {
+      "A_20261130": {
+        "metrics": {
+          "groups": 6,
+          "videos": 7,
+          "pair_rank": 0.5,
+          "balanced_accuracy": 0.5833333333333334,
+          "per_group": [
+            {
+              "action_block_id": "action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            {
+              "action_block_id": "action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            {
+              "action_block_id": "action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.0
+            },
+            {
+              "action_block_id": "action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            }
+          ]
+        },
+        "temporal_order_strata": {
+          "contact_earlier": {
+            "groups": 2,
+            "videos": 3,
+            "pair_rank": 1.0,
+            "balanced_accuracy": 0.75,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 1.0
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          },
+          "contact_later": {
+            "groups": 4,
+            "videos": 4,
+            "pair_rank": 0.25,
+            "balanced_accuracy": 0.5,
+            "per_group": [
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 1.0
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.0
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          }
+        },
+        "per_video": [
+          {
+            "card": "C01",
+            "pair_rank": 0.0,
+            "margin": -0.24978586589720292,
+            "balanced_accuracy": 0.0,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C02",
+            "pair_rank": 0.0,
+            "margin": -0.053218123391389635,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C03",
+            "pair_rank": 1.0,
+            "margin": 0.06186366379284009,
+            "balanced_accuracy": 1.0,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C04",
+            "pair_rank": 0.0,
+            "margin": -0.027176616149077237,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C05",
+            "pair_rank": 1.0,
+            "margin": 0.08133456730076755,
+            "balanced_accuracy": 1.0,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C06",
+            "pair_rank": 1.0,
+            "margin": 0.07525110461536527,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C08",
+            "pair_rank": 1.0,
+            "margin": 0.10791870423214234,
+            "balanced_accuracy": 1.0,
+            "temporal_order": "contact_earlier"
+          }
+        ]
+      },
+      "B_20261130": {
+        "metrics": {
+          "groups": 6,
+          "videos": 7,
+          "pair_rank": 0.6666666666666666,
+          "balanced_accuracy": 0.4166666666666667,
+          "per_group": [
+            {
+              "action_block_id": "action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.0
+            },
+            {
+              "action_block_id": "action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            }
+          ]
+        },
+        "temporal_order_strata": {
+          "contact_earlier": {
+            "groups": 2,
+            "videos": 3,
+            "pair_rank": 0.5,
+            "balanced_accuracy": 0.5,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          },
+          "contact_later": {
+            "groups": 4,
+            "videos": 4,
+            "pair_rank": 0.75,
+            "balanced_accuracy": 0.375,
+            "per_group": [
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.0
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          }
+        },
+        "per_video": [
+          {
+            "card": "C01",
+            "pair_rank": 0.0,
+            "margin": -0.08217323550340466,
+            "balanced_accuracy": 0.0,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C02",
+            "pair_rank": 1.0,
+            "margin": 0.005040816182887736,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C03",
+            "pair_rank": 0.0,
+            "margin": -0.024776881228265938,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C04",
+            "pair_rank": 1.0,
+            "margin": 0.0314887152340213,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C05",
+            "pair_rank": 1.0,
+            "margin": 0.07834199023717256,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C06",
+            "pair_rank": 1.0,
+            "margin": 0.011254531626411254,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C08",
+            "pair_rank": 0.0,
+            "margin": -0.0251260921662353,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          }
+        ]
+      },
+      "A_20261131": {
+        "metrics": {
+          "groups": 6,
+          "videos": 7,
+          "pair_rank": 0.75,
+          "balanced_accuracy": 0.5,
+          "per_group": [
+            {
+              "action_block_id": "action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank": 0.5,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            }
+          ]
+        },
+        "temporal_order_strata": {
+          "contact_earlier": {
+            "groups": 2,
+            "videos": 3,
+            "pair_rank": 0.75,
+            "balanced_accuracy": 0.5,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank": 0.5,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          },
+          "contact_later": {
+            "groups": 4,
+            "videos": 4,
+            "pair_rank": 0.75,
+            "balanced_accuracy": 0.5,
+            "per_group": [
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          }
+        },
+        "per_video": [
+          {
+            "card": "C01",
+            "pair_rank": 1.0,
+            "margin": 0.0005765939990632594,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C02",
+            "pair_rank": 0.0,
+            "margin": -0.01987224102662985,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C03",
+            "pair_rank": 0.0,
+            "margin": -0.0317179921330617,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C04",
+            "pair_rank": 1.0,
+            "margin": 0.009588903105449714,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C05",
+            "pair_rank": 1.0,
+            "margin": 0.011443337372854842,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C06",
+            "pair_rank": 1.0,
+            "margin": 0.0075261963579378865,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C08",
+            "pair_rank": 1.0,
+            "margin": 0.044389630186040085,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          }
+        ]
+      },
+      "B_20261131": {
+        "metrics": {
+          "groups": 6,
+          "videos": 7,
+          "pair_rank": 0.5,
+          "balanced_accuracy": 0.5,
+          "per_group": [
+            {
+              "action_block_id": "action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            }
+          ]
+        },
+        "temporal_order_strata": {
+          "contact_earlier": {
+            "groups": 2,
+            "videos": 3,
+            "pair_rank": 0.0,
+            "balanced_accuracy": 0.5,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          },
+          "contact_later": {
+            "groups": 4,
+            "videos": 4,
+            "pair_rank": 0.75,
+            "balanced_accuracy": 0.5,
+            "per_group": [
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              }
+            ]
+          }
+        },
+        "per_video": [
+          {
+            "card": "C01",
+            "pair_rank": 0.0,
+            "margin": -0.0016378872804875821,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C02",
+            "pair_rank": 1.0,
+            "margin": 0.010206881085340763,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C03",
+            "pair_rank": 0.0,
+            "margin": -0.0221143445478675,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C04",
+            "pair_rank": 1.0,
+            "margin": 0.008286286068581172,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C05",
+            "pair_rank": 1.0,
+            "margin": 0.021006735368831117,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C06",
+            "pair_rank": 0.0,
+            "margin": -0.024248247873237372,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C08",
+            "pair_rank": 0.0,
+            "margin": -0.02599317239584814,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_earlier"
+          }
+        ]
+      },
+      "C": {
+        "metrics": {
+          "groups": 6,
+          "videos": 7,
+          "pair_rank": 0.6666666666666666,
+          "balanced_accuracy": 0.5833333333333334,
+          "per_group": [
+            {
+              "action_block_id": "action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.0
+            },
+            {
+              "action_block_id": "action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            {
+              "action_block_id": "action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 1.0
+            },
+            {
+              "action_block_id": "action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank": 0.0,
+              "balanced_accuracy": 0.0
+            },
+            {
+              "action_block_id": "action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 0.5
+            },
+            {
+              "action_block_id": "action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank": 1.0,
+              "balanced_accuracy": 1.0
+            }
+          ]
+        },
+        "temporal_order_strata": {
+          "contact_earlier": {
+            "groups": 2,
+            "videos": 3,
+            "pair_rank": 0.0,
+            "balanced_accuracy": 0.0,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.0
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank": 0.0,
+                "balanced_accuracy": 0.0
+              }
+            ]
+          },
+          "contact_later": {
+            "groups": 4,
+            "videos": 4,
+            "pair_rank": 1.0,
+            "balanced_accuracy": 0.875,
+            "per_group": [
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 1.0
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 1.0
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 0.5
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank": 1.0,
+                "balanced_accuracy": 1.0
+              }
+            ]
+          }
+        },
+        "per_video": [
+          {
+            "card": "C01",
+            "pair_rank": 1.0,
+            "margin": 0.30882324851812104,
+            "balanced_accuracy": 0.5,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C02",
+            "pair_rank": 1.0,
+            "margin": 0.3847230783267692,
+            "balanced_accuracy": 1.0,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C03",
+            "pair_rank": 0.0,
+            "margin": -1.5506660216690342,
+            "balanced_accuracy": 0.0,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C04",
+            "pair_rank": 1.0,
+            "margin": 0.41330632883049123,
+            "balanced_accuracy": 1.0,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C05",
+            "pair_rank": 1.0,
+            "margin": 0.405486112258969,
+            "balanced_accuracy": 1.0,
+            "temporal_order": "contact_later"
+          },
+          {
+            "card": "C06",
+            "pair_rank": 0.0,
+            "margin": -0.849479136379991,
+            "balanced_accuracy": 0.0,
+            "temporal_order": "contact_earlier"
+          },
+          {
+            "card": "C08",
+            "pair_rank": 0.0,
+            "margin": -0.8681932769256696,
+            "balanced_accuracy": 0.0,
+            "temporal_order": "contact_earlier"
+          }
+        ]
+      }
+    },
+    "A_minus_B": {
+      "matched_seed_differences": {
+        "20261130": {
+          "action_block_equal": {
+            "pair_rank_delta": -0.16666666666666663,
+            "balanced_accuracy_delta": 0.16666666666666669,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank_delta": 1.0,
+                "balanced_accuracy_delta": 0.5
+              },
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank_delta": -1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.5
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank_delta": -1.0,
+                "balanced_accuracy_delta": 0.0
+              }
+            ]
+          },
+          "component_equal": {
+            "pair_rank_delta": -0.16666666666666663,
+            "balanced_accuracy_delta": 0.16666666666666669,
+            "per_group": [
+              {
+                "heldout_component": "action:action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank_delta": 1.0,
+                "balanced_accuracy_delta": 0.5
+              },
+              {
+                "heldout_component": "action:action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank_delta": -1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.5
+              },
+              {
+                "heldout_component": "action:action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank_delta": -1.0,
+                "balanced_accuracy_delta": 0.0
+              }
+            ]
+          }
+        },
+        "20261131": {
+          "action_block_equal": {
+            "pair_rank_delta": 0.25,
+            "balanced_accuracy_delta": 0.0,
+            "per_group": [
+              {
+                "action_block_id": "action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank_delta": 0.5,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank_delta": -1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank_delta": 1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank_delta": 1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "action_block_id": "action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              }
+            ]
+          },
+          "component_equal": {
+            "pair_rank_delta": 0.25,
+            "balanced_accuracy_delta": 0.0,
+            "per_group": [
+              {
+                "heldout_component": "action:action_block_3705604d7da5144cfbb1",
+                "videos": 2,
+                "pair_rank_delta": 0.5,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_513b78278c4fe60a8c36",
+                "videos": 1,
+                "pair_rank_delta": -1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_59a36267d34ced351f73",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_a86966868b4ac7870fcc",
+                "videos": 1,
+                "pair_rank_delta": 1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_c2a64640f5b35231e0c4",
+                "videos": 1,
+                "pair_rank_delta": 1.0,
+                "balanced_accuracy_delta": 0.0
+              },
+              {
+                "heldout_component": "action:action_block_f32b3b3c20631e12daa5",
+                "videos": 1,
+                "pair_rank_delta": 0.0,
+                "balanced_accuracy_delta": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "arithmetic_mean_of_both_seeds": {
+        "action_block_equal": {
+          "pair_rank_delta": 0.041666666666666685,
+          "balanced_accuracy_delta": 0.08333333333333334,
+          "per_group": [
+            {
+              "action_block_id": "action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank_delta": 0.75,
+              "balanced_accuracy_delta": 0.25
+            },
+            {
+              "action_block_id": "action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank_delta": -1.0,
+              "balanced_accuracy_delta": 0.0
+            },
+            {
+              "action_block_id": "action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank_delta": 0.0,
+              "balanced_accuracy_delta": 0.25
+            },
+            {
+              "action_block_id": "action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank_delta": 0.5,
+              "balanced_accuracy_delta": 0.0
+            },
+            {
+              "action_block_id": "action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank_delta": 0.5,
+              "balanced_accuracy_delta": 0.0
+            },
+            {
+              "action_block_id": "action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank_delta": -0.5,
+              "balanced_accuracy_delta": 0.0
+            }
+          ]
+        },
+        "component_equal": {
+          "pair_rank_delta": 0.041666666666666685,
+          "balanced_accuracy_delta": 0.08333333333333334,
+          "per_group": [
+            {
+              "heldout_component": "action:action_block_3705604d7da5144cfbb1",
+              "videos": 2,
+              "pair_rank_delta": 0.75,
+              "balanced_accuracy_delta": 0.25
+            },
+            {
+              "heldout_component": "action:action_block_513b78278c4fe60a8c36",
+              "videos": 1,
+              "pair_rank_delta": -1.0,
+              "balanced_accuracy_delta": 0.0
+            },
+            {
+              "heldout_component": "action:action_block_59a36267d34ced351f73",
+              "videos": 1,
+              "pair_rank_delta": 0.0,
+              "balanced_accuracy_delta": 0.25
+            },
+            {
+              "heldout_component": "action:action_block_a86966868b4ac7870fcc",
+              "videos": 1,
+              "pair_rank_delta": 0.5,
+              "balanced_accuracy_delta": 0.0
+            },
+            {
+              "heldout_component": "action:action_block_c2a64640f5b35231e0c4",
+              "videos": 1,
+              "pair_rank_delta": 0.5,
+              "balanced_accuracy_delta": 0.0
+            },
+            {
+              "heldout_component": "action:action_block_f32b3b3c20631e12daa5",
+              "videos": 1,
+              "pair_rank_delta": -0.5,
+              "balanced_accuracy_delta": 0.0
+            }
+          ]
+        }
+      },
+      "seed_selected": false,
+      "bootstrap_performed": false
+    },
+    "delete_one_component_descriptive": {
+      "method": "Delete one component from existing heldout scores, then recompute video/action-block means; no refit",
+      "inferential_claim": false,
+      "rows": [
+        {
+          "deleted_component": "action:action_block_3705604d7da5144cfbb1",
+          "matched_seed_differences": {
+            "20261130": {
+              "pair_rank_delta": -0.4,
+              "balanced_accuracy_delta": 0.09999999999999998
+            },
+            "20261131": {
+              "pair_rank_delta": 0.20000000000000007,
+              "balanced_accuracy_delta": 0.0
+            }
+          },
+          "both_seed_mean": {
+            "pair_rank_delta": -0.09999999999999998,
+            "balanced_accuracy_delta": 0.04999999999999999
+          }
+        },
+        {
+          "deleted_component": "action:action_block_513b78278c4fe60a8c36",
+          "matched_seed_differences": {
+            "20261130": {
+              "pair_rank_delta": 0.0,
+              "balanced_accuracy_delta": 0.19999999999999996
+            },
+            "20261131": {
+              "pair_rank_delta": 0.5,
+              "balanced_accuracy_delta": 0.0
+            }
+          },
+          "both_seed_mean": {
+            "pair_rank_delta": 0.25,
+            "balanced_accuracy_delta": 0.09999999999999998
+          }
+        },
+        {
+          "deleted_component": "action:action_block_59a36267d34ced351f73",
+          "matched_seed_differences": {
+            "20261130": {
+              "pair_rank_delta": -0.19999999999999996,
+              "balanced_accuracy_delta": 0.09999999999999998
+            },
+            "20261131": {
+              "pair_rank_delta": 0.29999999999999993,
+              "balanced_accuracy_delta": 0.0
+            }
+          },
+          "both_seed_mean": {
+            "pair_rank_delta": 0.04999999999999999,
+            "balanced_accuracy_delta": 0.04999999999999999
+          }
+        },
+        {
+          "deleted_component": "action:action_block_a86966868b4ac7870fcc",
+          "matched_seed_differences": {
+            "20261130": {
+              "pair_rank_delta": -0.19999999999999996,
+              "balanced_accuracy_delta": 0.19999999999999996
+            },
+            "20261131": {
+              "pair_rank_delta": 0.09999999999999998,
+              "balanced_accuracy_delta": 0.0
+            }
+          },
+          "both_seed_mean": {
+            "pair_rank_delta": -0.04999999999999999,
+            "balanced_accuracy_delta": 0.09999999999999998
+          }
+        },
+        {
+          "deleted_component": "action:action_block_c2a64640f5b35231e0c4",
+          "matched_seed_differences": {
+            "20261130": {
+              "pair_rank_delta": -0.20000000000000007,
+              "balanced_accuracy_delta": 0.19999999999999996
+            },
+            "20261131": {
+              "pair_rank_delta": 0.09999999999999998,
+              "balanced_accuracy_delta": 0.0
+            }
+          },
+          "both_seed_mean": {
+            "pair_rank_delta": -0.050000000000000044,
+            "balanced_accuracy_delta": 0.09999999999999998
+          }
+        },
+        {
+          "deleted_component": "action:action_block_f32b3b3c20631e12daa5",
+          "matched_seed_differences": {
+            "20261130": {
+              "pair_rank_delta": 0.0,
+              "balanced_accuracy_delta": 0.19999999999999996
+            },
+            "20261131": {
+              "pair_rank_delta": 0.29999999999999993,
+              "balanced_accuracy_delta": 0.0
+            }
+          },
+          "both_seed_mean": {
+            "pair_rank_delta": 0.14999999999999997,
+            "balanced_accuracy_delta": 0.09999999999999998
+          }
+        }
+      ]
+    },
+    "interpretation_gates": {
+      "temporal_order_component_counts": {
+        "contact_earlier": 2,
+        "contact_later": 4
+      },
+      "each_order_has_at_least_two_components": true,
+      "gate_meaning": "Interpretation safeguard, not a power calculation; no fitted arm/fold is selected by it"
+    }
+  }
+}

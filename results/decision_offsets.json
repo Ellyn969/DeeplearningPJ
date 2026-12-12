@@ -1,0 +1,182 @@
+{
+  "joint": {
+    "identity": {
+      "status": "fixed",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ordinary_nll": {
+      "status": "converged",
+      "offset": [
+        -0.622109402379112,
+        0.0,
+        -0.8364663181912246
+      ],
+      "gradient_linf": 3.872238901053704e-14,
+      "iterations": 4,
+      "l2": 0.001,
+      "objective": 0.6172940792379309,
+      "history": [
+        {
+          "iteration": 0,
+          "objective": 0.6574303066675385,
+          "gradient_linf": 0.061967544990010476
+        },
+        {
+          "iteration": 1,
+          "objective": 0.6175994092679655,
+          "gradient_linf": 0.005851744099613905
+        },
+        {
+          "iteration": 2,
+          "objective": 0.6172942278173358,
+          "gradient_linf": 0.0001425258431635997
+        },
+        {
+          "iteration": 3,
+          "objective": 0.6172940792379932,
+          "gradient_linf": 9.226933211047266e-08
+        },
+        {
+          "iteration": 4,
+          "objective": 0.6172940792379309,
+          "gradient_linf": 3.872238901053704e-14
+        }
+      ],
+      "objective_kind": "ordinary_nll"
+    },
+    "balanced_nll": {
+      "status": "converged",
+      "offset": [
+        0.8522757075343855,
+        0.0,
+        1.3109399608523113
+      ],
+      "gradient_linf": 7.135134497127105e-15,
+      "iterations": 4,
+      "l2": 0.001,
+      "objective": 0.9358625265964079,
+      "history": [
+        {
+          "iteration": 0,
+          "objective": 1.0465188635117812,
+          "gradient_linf": 0.13214716464077375
+        },
+        {
+          "iteration": 1,
+          "objective": 0.9379077289578709,
+          "gradient_linf": 0.024450584341825832
+        },
+        {
+          "iteration": 2,
+          "objective": 0.9358632527459005,
+          "gradient_linf": 0.00025236986186953116
+        },
+        {
+          "iteration": 3,
+          "objective": 0.9358625265964685,
+          "gradient_linf": 8.41934271442234e-08
+        },
+        {
+          "iteration": 4,
+          "objective": 0.9358625265964079,
+          "gradient_linf": 7.135134497127105e-15
+        }
+      ],
+      "objective_kind": "balanced_nll"
+    }
+  },
+  "text": {
+    "identity": {
+      "status": "fixed",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ordinary_nll": {
+      "status": "converged",
+      "offset": [
+        -0.6696781268281483,
+        0.0,
+        -0.8840594095878541
+      ],
+      "gradient_linf": 1.1641916814256192e-12,
+      "iterations": 4,
+      "l2": 0.001,
+      "objective": 0.6957247250226013,
+      "history": [
+        {
+          "iteration": 0,
+          "objective": 0.7530995110303469,
+          "gradient_linf": 0.08209423408323813
+        },
+        {
+          "iteration": 1,
+          "objective": 0.6963049241914918,
+          "gradient_linf": 0.008956553663168115
+        },
+        {
+          "iteration": 2,
+          "objective": 0.6957253957453169,
+          "gradient_linf": 0.00032593914856939607
+        },
+        {
+          "iteration": 3,
+          "objective": 0.6957247250241666,
+          "gradient_linf": 4.974626104205845e-07
+        },
+        {
+          "iteration": 4,
+          "objective": 0.6957247250226013,
+          "gradient_linf": 1.1641916814256192e-12
+        }
+      ],
+      "objective_kind": "ordinary_nll"
+    },
+    "balanced_nll": {
+      "status": "converged",
+      "offset": [
+        0.7738375807414594,
+        0.0,
+        1.2233874108701988
+      ],
+      "gradient_linf": 2.9116791443184464e-13,
+      "iterations": 4,
+      "l2": 0.001,
+      "objective": 1.042498490257552,
+      "history": [
+        {
+          "iteration": 0,
+          "objective": 1.1628564942078947,
+          "gradient_linf": 0.1541956552268121
+        },
+        {
+          "iteration": 1,
+          "objective": 1.046225566273843,
+          "gradient_linf": 0.03649782433351125
+        },
+        {
+          "iteration": 2,
+          "objective": 1.0425010882746955,
+          "gradient_linf": 0.0005868401409032606
+        },
+        {
+          "iteration": 3,
+          "objective": 1.0424984902588819,
+          "gradient_linf": 4.877927329897903e-07
+        },
+        {
+          "iteration": 4,
+          "objective": 1.042498490257552,
+          "gradient_linf": 2.9116791443184464e-13
+        }
+      ],
+      "objective_kind": "balanced_nll"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "sample_id": "sample_04231fcad6b9ca784ea9",
+    "video_id": "vid_a21f87293b444313357d",
+    "partition": "train",
+    "action_block_id": "action_block_c2a64640f5b35231e0c4",
+    "scene_component_id": "scene_component_48103dbc4211d8281576",
+    "rule_text": "The person's foot and the stone make contact briefly."
+  },
+  {
+    "sample_id": "sample_10d37c06fde5308b4f64",
+    "video_id": "vid_c23fb908eed249be6f53",
+    "partition": "train",
+    "action_block_id": "action_block_cc31708ddd2e83d8e3c1",
+    "scene_component_id": "scene_component_240f66e5cf6d5133a34d",
+    "rule_text": "The finger and the punch make contact."
+  },
+  {
+    "sample_id": "sample_202cc6ccfbea6ee535f9",
+    "video_id": "vid_0c1640adae763835e6f9",
+    "partition": "train",
+    "action_block_id": "action_block_f8ab7fab48f53ce5a3c3",
+    "scene_component_id": "scene_component_178b3cd4640cf95e679c",
+    "rule_text": "The dog remains in contact with the ground."
+  }
+]

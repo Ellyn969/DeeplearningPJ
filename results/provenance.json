@@ -1,0 +1,14 @@
+{
+  "source_report": "https://github.com/Ellyn969/dl-report",
+  "source_report_commit": "1c35651",
+  "scientific_values": "Unchanged from final report evidence and archived predictions. Prediction rows are restricted to final cohorts and source hashes identify original records. Export paths and field selections are new.",
+  "class_order": [
+    "violated",
+    "followed",
+    "cannot_be_determined"
+  ],
+  "test_setting_count": 39,
+  "base_test_prediction_count": 27,
+  "validation_prediction_sets": 46,
+  "excluded": "Earlier data revisions; removed fixed-budget sampling experiments; exploratory models absent from final manuscript; infrastructure, scheduler and session records."
+}

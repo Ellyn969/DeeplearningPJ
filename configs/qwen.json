@@ -1,0 +1,45 @@
+{
+  "version": "qwen_video_v1",
+  "model_repo": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "max_native_frames": 64,
+  "max_frame_pixels": 147456,
+  "min_frame_pixels": 4096,
+  "max_tokens": 8192,
+  "temporal_patch_size": 2,
+  "timestamp_source": "decoded native frame PTS; pair mean rendered by native Qwen template to 0.1 seconds",
+  "sample": "nearest native frames to uniform true-PTS targets; unique sorted indices; odd length pads final frame once",
+  "do_sample_frames": false,
+  "prompt": "Assess the supplied video against the rule using visible evidence.\nThe categories are violated, followed, and cannot be determined.\nCannot be determined means the video does not provide enough evidence\nto assess this rule; it does not mean low model confidence.\nRule: {original_rule_text}",
+  "readout": "last valid token after final language norm, FP32 Linear(2560,3)",
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "language": "all attention q_proj,k_proj,v_proj,o_proj",
+    "vision": "last4 attention qkv,proj; only Q-LangVision"
+  },
+  "training": {
+    "precision": "bfloat16",
+    "effective_batch": 16,
+    "epochs": 10,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_fraction": 0.1,
+    "schedule": "cosine",
+    "gradient_clip": 1.0,
+    "loss": "sum(class_weight*CE)/logical_batch_size",
+    "recipes": {
+      "R1": {
+        "head_lr": 0.0003,
+        "language_lr": 1e-05,
+        "vision_lr": 2e-06
+      }
+    },
+    "selection_seed": 20261130
+  }
+}

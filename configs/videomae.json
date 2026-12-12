@@ -1,0 +1,36 @@
+{
+  "input_policy_id": "full_frame_letterbox_4x16_v1",
+  "variant": "A",
+  "vision_model": {
+    "repo_id": "MCG-NJU/videomae-base-finetuned-kinetics",
+    "revision": "488eb9a0565f257b32866000305c8178965eb9f6",
+    "local_dir": "models/videomae-base-finetuned-kinetics"
+  },
+  "sampler": {
+    "version": "pts_equal_windows_v1",
+    "windows": 4,
+    "frames_per_window": 16,
+    "feature_layers": [
+      4,
+      8,
+      12
+    ],
+    "max_duration_s": 8.0
+  },
+  "views": [
+    "global"
+  ],
+  "input_size": [
+    224,
+    224
+  ],
+  "processor": {
+    "do_resize": false,
+    "do_center_crop": false
+  },
+  "text_model": {
+    "repo_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "local_dir": "models/all-MiniLM-L6-v2"
+  }
+}

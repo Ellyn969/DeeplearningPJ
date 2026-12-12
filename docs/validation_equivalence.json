@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "n3": {
+    "full": {
+      "initial_tensors_exact": true,
+      "loss_and_clipped_gradient_exact": true,
+      "three_optimizer_updates_including_tail_exact": true,
+      "prediction_exact": true
+    },
+    "queryoff": {
+      "initial_tensors_exact": true,
+      "loss_and_clipped_gradient_exact": true,
+      "three_optimizer_updates_including_tail_exact": true,
+      "prediction_exact": true
+    },
+    "mean": {
+      "initial_tensors_exact": true,
+      "loss_and_clipped_gradient_exact": true,
+      "three_optimizer_updates_including_tail_exact": true,
+      "prediction_exact": true
+    },
+    "null": {
+      "initial_tensors_exact": true,
+      "loss_and_clipped_gradient_exact": true,
+      "three_optimizer_updates_including_tail_exact": true,
+      "prediction_exact": true
+    }
+  },
+  "full_gpu_retraining_performed": false,
+  "letterbox": {
+    "pixel_and_geometry_exact": true,
+    "aspect_ratios_checked": 4
+  },
+  "source_hashes": {
+    "src/videorule/architecture_heads_v3.py": "8635e8e95b73d7c1d66b1acb8720f552b55c647fe175b431f5338194b204cb67",
+    "reports/a_plus_followup_20261203/videomae/reader.py": "18c27c833da6a880e0a985cb3b23b3209a677c5e91f3aada35180a63b8baf2a1",
+    "opensource/src/videorule/videomae_model.py": "57ed44e826b51c7a657b88d3de918c83f8e167e612d4e847bb8585c11201e540"
+  },
+  "qwen": {
+    "Q-Frozen": {
+      "random_tiny_engineering_fixture": true,
+      "initial_tensors_and_trainable_allowlist_exact": true,
+      "text_forward_loss_gradient_and_two_optimizer_updates_exact": true
+    },
+    "Q-Lang": {
+      "random_tiny_engineering_fixture": true,
+      "initial_tensors_and_trainable_allowlist_exact": true,
+      "text_forward_loss_gradient_and_two_optimizer_updates_exact": true
+    },
+    "Q-LangVision": {
+      "random_tiny_engineering_fixture": true,
+      "initial_tensors_and_trainable_allowlist_exact": true,
+      "text_forward_loss_gradient_and_two_optimizer_updates_exact": true
+    }
+  },
+  "qwen_schedule_and_paired_order_exact": true,
+  "p1w": {
+    "initial_tensors_exact": true,
+    "rule_only_forward_exact": true
+  },
+  "formatting": {
+    "formatter": "ruff 0.15.1",
+    "all_python_syntax_trees_unchanged": true,
+    "python_files_checked": 36,
+    "public_model_file_sha256": "651204117b8e19ec946e4d1390c80f15ab618bb7f71fa09f363a6735cb0b7286",
+    "note": "Source hashes above identify the numerical comparisons before formatting. Final formatting was independently checked to preserve every Python syntax tree."
+  }
+}
